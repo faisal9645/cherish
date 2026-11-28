@@ -1,0 +1,15 @@
+{
+  "versionCode": 356,
+  "versionName": "1.8.184",
+  "tagName": "v1.8.184-356",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.184-356/app_update_356_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.184-356/app_update_356_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.184-356/app_update_356_calculator.apk",
+  "assetSize": 23788646,
+  "assetSizeNotes": 23788646,
+  "assetSizeCalculator": 23788642,
+  "sha256Notes": "3767e83857c71328c7a377602d1a6bef1520b01b68952643e50ba75a60fa38c1",
+  "sha256Calculator": "471fc7b54eb56f4f86db4edbc4cffb36c5ef9d589c5149f3d0204429c92ffbc1",
+  "releaseNotes": "Notes v1.8.184 (Build 356):\n• Shared Gallery has its own GIFs tab\n• Select items in Shared Gallery to share them again\n• WhatsApp and Telegram icons are easier to see on your own messages\n• Jump to date is easier to use\n• Older chat history loads more reliably",
+  "releaseDate": "2026-11-28T23:19:04Z"
+}
