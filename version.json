@@ -1,15 +1,15 @@
 {
-  "versionCode": 359,
-  "versionName": "1.8.187",
-  "tagName": "v1.8.187-359",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.187-359/app_update_359_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.187-359/app_update_359_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.187-359/app_update_359_calculator.apk",
-  "assetSize": 23811982,
-  "assetSizeNotes": 23811982,
-  "assetSizeCalculator": 23811986,
-  "sha256Notes": "2d5d62013328864fec5214045f7d32d98b3000878d65171f86d61f268340333a",
-  "sha256Calculator": "a53a3b2669f2a700da4d98595d5378a36010cc89442ad22caece609d6d899e3d",
-  "releaseNotes": "Notes v1.8.187 (Build 359):\n• Older chats, calendar jumps, and Shared Gallery imported media and video calls load more reliably\n• Watch Together only opens when you tap Join and handles ended sessions cleanly\n• Calendar date jump stays accurate past midnight with a clearer today highlight\n• More reliable Google Drive backup and offline message delivery",
-  "releaseDate": "2026-11-29T02:20:34Z"
+  "versionCode": 360,
+  "versionName": "1.8.188",
+  "tagName": "v1.8.188-360",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.188-360/app_update_360_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.188-360/app_update_360_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.188-360/app_update_360_calculator.apk",
+  "assetSize": 23815562,
+  "assetSizeNotes": 23815562,
+  "assetSizeCalculator": 23815562,
+  "sha256Notes": "e7c7a9ca947a0ce5923bc1169a84ebc36d52203fc080fb1edac178f192489761",
+  "sha256Calculator": "18bc198673c0ab90f1e5ffe66b1900301f7c1e0bee81b3a5e261986f22d03612",
+  "releaseNotes": "Notes v1.8.188 (Build 360):\n• Smoother and more reliable calendar date jumps, including offline saved-message fallback\n• Faster older chat scrolling and more responsive history recovery controls\n• Newly imported messages appear immediately while browsing older dates, with cleaner import badge contrast",
+  "releaseDate": "2026-11-29T07:25:40Z"
 }
