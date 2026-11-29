@@ -1,15 +1,15 @@
 {
-  "versionCode": 364,
-  "versionName": "1.8.192",
-  "tagName": "v1.8.192-364",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.192-364/app_update_364_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.192-364/app_update_364_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.192-364/app_update_364_calculator.apk",
-  "assetSize": 23875186,
-  "assetSizeNotes": 23875186,
-  "assetSizeCalculator": 23875190,
-  "sha256Notes": "5cd24c0acd9cc13a1b0ede6ce8febe470fb57fde3af717f408c4fa6fdf4af014",
-  "sha256Calculator": "bd182efab621093d9e357b7d0bcf1bd44f215da1d7677bdbe137f6391edad59e",
-  "releaseNotes": "Notes v1.8.192 (Build 364):\n• Faster chat history loading when the server is slow\n• Pinned messages stay after an app update\n• Calls no longer hang forever on Starting or Connecting",
-  "releaseDate": "2026-11-29T18:18:59Z"
+  "versionCode": 365,
+  "versionName": "1.8.193",
+  "tagName": "v1.8.193-365",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.193-365/app_update_365_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.193-365/app_update_365_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.193-365/app_update_365_calculator.apk",
+  "assetSize": 23874282,
+  "assetSizeNotes": 23874282,
+  "assetSizeCalculator": 23874290,
+  "sha256Notes": "ed889767ec1ef71e4f520e0c399ce4f8d089b4ecd54b76edd1af606207c03602",
+  "sha256Calculator": "e13dbee9851121b901a03b80b6a60c817758e9f7107b4f32eb09fcd144c2622e",
+  "releaseNotes": "Notes v1.8.193 (Build 365):\n• Older chat keeps loading instead of stopping early\n• Smoother scroll when loading older messages\n• More reliable calendar day jumps\n• Shared Gallery loads more reliably from what is already on the phone",
+  "releaseDate": "2026-11-29T18:46:33Z"
 }
