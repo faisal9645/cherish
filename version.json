@@ -1,15 +1,15 @@
 {
-  "versionCode": 362,
-  "versionName": "1.8.190",
-  "tagName": "v1.8.190-362",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.190-362/app_update_362_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.190-362/app_update_362_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.190-362/app_update_362_calculator.apk",
-  "assetSize": 23861114,
-  "assetSizeNotes": 23861114,
-  "assetSizeCalculator": 23861114,
-  "sha256Notes": "01c0dde057ff72ecd839a97cc3cff0a5ea0c2c959b82c5fce78e098f106b5b88",
-  "sha256Calculator": "f8d9f5b92b4e95766575650f7af650d87a6594263a81265f937356de4d71bec1",
-  "releaseNotes": "Notes v1.8.190 (Build 362):\n• More reliable Shared Gallery resharing, faster gallery loading, and cleaner GIF grouping\n• Smoother calendar date jumps and on-demand paging toward today\n• Better WhatsApp voice note import, audio playback controls, and waveform display",
-  "releaseDate": "2026-11-29T11:11:26Z"
+  "versionCode": 363,
+  "versionName": "1.8.191",
+  "tagName": "v1.8.191-363",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.191-363/app_update_363_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.191-363/app_update_363_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.191-363/app_update_363_calculator.apk",
+  "assetSize": 23858638,
+  "assetSizeNotes": 23858638,
+  "assetSizeCalculator": 23858634,
+  "sha256Notes": "65884d256561233b08651d39794aac9852432609df0079942a4cdae9c8055348",
+  "sha256Calculator": "8fbcbecea73868580f22c609c865968bd263bd7547cb65772830986e230a6fc7",
+  "releaseNotes": "Notes v1.8.191 (Build 363):\n• Imported WhatsApp photos and voice notes appear in chat and Shared Gallery\n• Smoother calendar date jumps without the extra loading flash",
+  "releaseDate": "2026-11-29T12:51:32Z"
 }
