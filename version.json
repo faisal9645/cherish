@@ -1,15 +1,15 @@
 {
-  "versionCode": 361,
-  "versionName": "1.8.189",
-  "tagName": "v1.8.189-361",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.189-361/app_update_361_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.189-361/app_update_361_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.189-361/app_update_361_calculator.apk",
-  "assetSize": 23850962,
-  "assetSizeNotes": 23850962,
-  "assetSizeCalculator": 23850966,
-  "sha256Notes": "93456b61911a2b7851fd1228647b05d1072dcd8404b10e544814c5b3d4f73d12",
-  "sha256Calculator": "2996729cdad77a3c8d5aed958c7c5c12b411f55c0c121e21b3eb5803f29da351",
-  "releaseNotes": "Notes v1.8.189 (Build 361):\n• More reliable offline photo, video, and voice delivery with safer attachment caching and retries\n• Stronger backup archive verification and smoother large-history restores\n• Improved voice note playback, audio focus handling, and cleaner media gallery browsing\n• Better history import support for large multi-chat exports, voice waveforms, and date navigation",
-  "releaseDate": "2026-11-29T09:36:54Z"
+  "versionCode": 362,
+  "versionName": "1.8.190",
+  "tagName": "v1.8.190-362",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.190-362/app_update_362_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.190-362/app_update_362_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.190-362/app_update_362_calculator.apk",
+  "assetSize": 23861114,
+  "assetSizeNotes": 23861114,
+  "assetSizeCalculator": 23861114,
+  "sha256Notes": "01c0dde057ff72ecd839a97cc3cff0a5ea0c2c959b82c5fce78e098f106b5b88",
+  "sha256Calculator": "f8d9f5b92b4e95766575650f7af650d87a6594263a81265f937356de4d71bec1",
+  "releaseNotes": "Notes v1.8.190 (Build 362):\n• More reliable Shared Gallery resharing, faster gallery loading, and cleaner GIF grouping\n• Smoother calendar date jumps and on-demand paging toward today\n• Better WhatsApp voice note import, audio playback controls, and waveform display",
+  "releaseDate": "2026-11-29T11:11:26Z"
 }
