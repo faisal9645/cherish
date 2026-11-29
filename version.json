@@ -1,15 +1,15 @@
 {
-  "versionCode": 357,
-  "versionName": "1.8.185",
-  "tagName": "v1.8.185-357",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.185-357/app_update_357_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.185-357/app_update_357_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.185-357/app_update_357_calculator.apk",
-  "assetSize": 23789910,
-  "assetSizeNotes": 23789910,
-  "assetSizeCalculator": 23789910,
-  "sha256Notes": "6f0b179aecef4be247cb79d85379dac78658baa96202c73b1c770e458a37312b",
-  "sha256Calculator": "94132958610ac22723a0a8d63b67a53976839ad3cc389dcc06d1a9279588be90",
-  "releaseNotes": "Notes v1.8.185 (Build 357):\n• Settings shows the updates link under Check for Updates; tap it to copy",
-  "releaseDate": "2026-11-28T23:48:16Z"
+  "versionCode": 358,
+  "versionName": "1.8.186",
+  "tagName": "v1.8.186-358",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.186-358/app_update_358_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.186-358/app_update_358_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.186-358/app_update_358_calculator.apk",
+  "assetSize": 23812142,
+  "assetSizeNotes": 23812142,
+  "assetSizeCalculator": 23812138,
+  "sha256Notes": "09248b9e07f36c53235f3c27c2ecffe137b463d2dc206938fcde514add3c295e",
+  "sha256Calculator": "a4908cf3843f7d6ef0a4371812c416a42f6570b4829e984847d2278fd370ac2a",
+  "releaseNotes": "Notes v1.8.186 (Build 358):\n• Clearer Dubai and India local time display across chat, home, settings, and Synchronicity\n• More reliable voice calls between UAE and India with faster proxy fallback and recovery\n• Anniversaries, birthdays, Synchronicity moments, and starry goodnights now align across time zones\n• Faster calendar date jumps and smoother Shared Gallery filtering",
+  "releaseDate": "2026-11-29T01:41:08Z"
 }
