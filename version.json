@@ -1,15 +1,15 @@
 {
-  "versionCode": 363,
-  "versionName": "1.8.191",
-  "tagName": "v1.8.191-363",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.191-363/app_update_363_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.191-363/app_update_363_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.191-363/app_update_363_calculator.apk",
-  "assetSize": 23858638,
-  "assetSizeNotes": 23858638,
-  "assetSizeCalculator": 23858634,
-  "sha256Notes": "65884d256561233b08651d39794aac9852432609df0079942a4cdae9c8055348",
-  "sha256Calculator": "8fbcbecea73868580f22c609c865968bd263bd7547cb65772830986e230a6fc7",
-  "releaseNotes": "Notes v1.8.191 (Build 363):\n• Imported WhatsApp photos and voice notes appear in chat and Shared Gallery\n• Smoother calendar date jumps without the extra loading flash",
-  "releaseDate": "2026-11-29T12:51:32Z"
+  "versionCode": 364,
+  "versionName": "1.8.192",
+  "tagName": "v1.8.192-364",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.192-364/app_update_364_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.192-364/app_update_364_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.192-364/app_update_364_calculator.apk",
+  "assetSize": 23875186,
+  "assetSizeNotes": 23875186,
+  "assetSizeCalculator": 23875190,
+  "sha256Notes": "5cd24c0acd9cc13a1b0ede6ce8febe470fb57fde3af717f408c4fa6fdf4af014",
+  "sha256Calculator": "bd182efab621093d9e357b7d0bcf1bd44f215da1d7677bdbe137f6391edad59e",
+  "releaseNotes": "Notes v1.8.192 (Build 364):\n• Faster chat history loading when the server is slow\n• Pinned messages stay after an app update\n• Calls no longer hang forever on Starting or Connecting",
+  "releaseDate": "2026-11-29T18:18:59Z"
 }
