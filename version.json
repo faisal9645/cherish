@@ -1,15 +1,15 @@
 {
-  "versionCode": 372,
-  "versionName": "1.8.200",
-  "tagName": "v1.8.200-372",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.200-372/app_update_372_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.200-372/app_update_372_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.200-372/app_update_372_calculator.apk",
-  "assetSize": 23888002,
-  "assetSizeNotes": 23888002,
-  "assetSizeCalculator": 23887958,
-  "sha256Notes": "f05c827f4f1be775e34473f04b5244325554684e498d3646255421280af638a5",
-  "sha256Calculator": "d61b9636e3dce1ae80bd0d361cf2005e66342283d767b915d08f4f983be4a3a0",
-  "releaseNotes": "Notes v1.8.200 (Build 372):\n• Bug fixes and refinements",
-  "releaseDate": "2026-11-30T15:01:15Z"
+  "versionCode": 373,
+  "versionName": "1.8.201",
+  "tagName": "v1.8.201-373",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.201-373/app_update_373_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.201-373/app_update_373_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.201-373/app_update_373_calculator.apk",
+  "assetSize": 23896042,
+  "assetSizeNotes": 23896042,
+  "assetSizeCalculator": 23896014,
+  "sha256Notes": "86d2baf2422fbb727da53cd2dea92b8e673dfef674ff937e1551bbd36d53afe9",
+  "sha256Calculator": "51da1ee1bac5fa518ddfee78c3bfc326dd3e3e0cddb2bca732c0d76d3ee72c33",
+  "releaseNotes": "Notes v1.8.201 (Build 373):\n• Bug fixes and refinements",
+  "releaseDate": "2026-11-30T16:51:57Z"
 }
