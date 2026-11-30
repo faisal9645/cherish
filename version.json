@@ -1,15 +1,15 @@
 {
-  "versionCode": 365,
-  "versionName": "1.8.193",
-  "tagName": "v1.8.193-365",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.193-365/app_update_365_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.193-365/app_update_365_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.193-365/app_update_365_calculator.apk",
-  "assetSize": 23874282,
-  "assetSizeNotes": 23874282,
-  "assetSizeCalculator": 23874290,
-  "sha256Notes": "ed889767ec1ef71e4f520e0c399ce4f8d089b4ecd54b76edd1af606207c03602",
-  "sha256Calculator": "e13dbee9851121b901a03b80b6a60c817758e9f7107b4f32eb09fcd144c2622e",
-  "releaseNotes": "Notes v1.8.193 (Build 365):\n• Older chat keeps loading instead of stopping early\n• Smoother scroll when loading older messages\n• More reliable calendar day jumps\n• Shared Gallery loads more reliably from what is already on the phone",
-  "releaseDate": "2026-11-29T18:46:33Z"
+  "versionCode": 366,
+  "versionName": "1.8.194",
+  "tagName": "v1.8.194-366",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.194-366/app_update_366_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.194-366/app_update_366_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.194-366/app_update_366_calculator.apk",
+  "assetSize": 23881950,
+  "assetSizeNotes": 23881950,
+  "assetSizeCalculator": 23881950,
+  "sha256Notes": "59f3d0cff417623970e019bd770be8f82a6f64956676c9495e528c1b0af75147",
+  "sha256Calculator": "580ef62dc8c5e143e5220a07c4e6cad9090c382f278dfe4c15c05e16fad02b28",
+  "releaseNotes": "Notes v1.8.194 (Build 366):\n• Shared Gallery release build fix. Private chat input placeholder.",
+  "releaseDate": "2026-11-30T07:19:39Z"
 }
