@@ -1,15 +1,15 @@
 {
-  "versionCode": 368,
-  "versionName": "1.8.196",
-  "tagName": "v1.8.196-368",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.196-368/app_update_368_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.196-368/app_update_368_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.196-368/app_update_368_calculator.apk",
-  "assetSize": 23888482,
-  "assetSizeNotes": 23888482,
-  "assetSizeCalculator": 23888482,
-  "sha256Notes": "f61b79b4d1256bffbd8ac73f5758600173035f95f4e80cb5860a21339bfc2b27",
-  "sha256Calculator": "92004d0e234587bea13137d87fd1611e8e0a3fec2869242f5572209b67d0169d",
-  "releaseNotes": "Notes v1.8.196 (Build 368):\n• Everything mode history recovery is more reliable when reopening chat. Shared Gallery media filter counts stay accurate with deduped photos.",
-  "releaseDate": "2026-11-30T09:13:50Z"
+  "versionCode": 369,
+  "versionName": "1.8.197",
+  "tagName": "v1.8.197-369",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.197-369/app_update_369_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.197-369/app_update_369_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.197-369/app_update_369_calculator.apk",
+  "assetSize": 23888642,
+  "assetSizeNotes": 23888642,
+  "assetSizeCalculator": 23888646,
+  "sha256Notes": "68983a6bf500113fbbbf16e35c63b5d13912973014328220a4747becc9480ed0",
+  "sha256Calculator": "02b9e4f41a93d9470bb2fd85426f57862cd4388e417bd21a1e1999084d444dee",
+  "releaseNotes": "Notes v1.8.197 (Build 369):\n• App updates reopen more reliably after install. Everything mode loads earlier chat text more completely.",
+  "releaseDate": "2026-11-30T09:51:48Z"
 }
