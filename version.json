@@ -1,15 +1,15 @@
 {
-  "versionCode": 369,
-  "versionName": "1.8.197",
-  "tagName": "v1.8.197-369",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.197-369/app_update_369_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.197-369/app_update_369_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.197-369/app_update_369_calculator.apk",
-  "assetSize": 23888642,
-  "assetSizeNotes": 23888642,
-  "assetSizeCalculator": 23888646,
-  "sha256Notes": "68983a6bf500113fbbbf16e35c63b5d13912973014328220a4747becc9480ed0",
-  "sha256Calculator": "02b9e4f41a93d9470bb2fd85426f57862cd4388e417bd21a1e1999084d444dee",
-  "releaseNotes": "Notes v1.8.197 (Build 369):\n• App updates reopen more reliably after install. Everything mode loads earlier chat text more completely.",
-  "releaseDate": "2026-11-30T09:51:48Z"
+  "versionCode": 370,
+  "versionName": "1.8.198",
+  "tagName": "v1.8.198-370",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.198-370/app_update_370_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.198-370/app_update_370_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.198-370/app_update_370_calculator.apk",
+  "assetSize": 23889694,
+  "assetSizeNotes": 23889694,
+  "assetSizeCalculator": 23889698,
+  "sha256Notes": "afa60c47e129a6e4bf6569045fdd58d442a67624a0795a1ea1d1e98d9760f200",
+  "sha256Calculator": "edf8bc748fa6e35b4515fda61a99a4fad4f2193b3748c2c1dd6d6e56f6b3c247",
+  "releaseNotes": "Notes v1.8.198 (Build 370):\n• Older chats and Shared Gallery load more completely in Everything mode, including WhatsApp and Telegram history. Photo tree keeps past profile photos after remount.",
+  "releaseDate": "2026-11-30T11:50:30Z"
 }
