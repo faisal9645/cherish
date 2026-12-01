@@ -1,15 +1,15 @@
 {
-  "versionCode": 379,
-  "versionName": "1.8.207",
-  "tagName": "v1.8.207-379",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.207-379/app_update_379_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.207-379/app_update_379_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.207-379/app_update_379_calculator.apk",
-  "assetSize": 23915586,
-  "assetSizeNotes": 23915586,
-  "assetSizeCalculator": 23915462,
-  "sha256Notes": "266d95a07d0c8abbeb3211c35fafae386094c8907561437842e94a5cab8cbc72",
-  "sha256Calculator": "08b0949b8e75da18bec49ed47d612a2a7322a2d641f841713585ae9567ab83bb",
-  "releaseNotes": "Notes v1.8.207 (Build 379):\n• Everything no longer gets stuck at 5% while preparing\n• Bug fixes and refinements",
-  "releaseDate": "2026-12-01T10:38:52Z"
+  "versionCode": 380,
+  "versionName": "1.8.208",
+  "tagName": "v1.8.208-380",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.208-380/app_update_380_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.208-380/app_update_380_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.208-380/app_update_380_calculator.apk",
+  "assetSize": 23916618,
+  "assetSizeNotes": 23916618,
+  "assetSizeCalculator": 23916570,
+  "sha256Notes": "e544e34831bf236bc4899064a5e8341da350ea4bb4b6972b50e6c44c5cb7e2f9",
+  "sha256Calculator": "1a7f9d831980834ec25d433af38c1ea3f9df468f8b41ae9534f6b2d4f205b736",
+  "releaseNotes": "Notes v1.8.208 (Build 380):\n• Bug fixes and refinements",
+  "releaseDate": "2026-12-01T13:00:28Z"
 }
