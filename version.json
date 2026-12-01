@@ -1,15 +1,15 @@
 {
-  "versionCode": 378,
-  "versionName": "1.8.206",
-  "tagName": "v1.8.206-378",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.206-378/app_update_378_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.206-378/app_update_378_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.206-378/app_update_378_calculator.apk",
-  "assetSize": 23914562,
-  "assetSizeNotes": 23914562,
-  "assetSizeCalculator": 23914434,
-  "sha256Notes": "a110cf181b34457cdc7baa3de4d1973e409ad4b71c8ad3416cad879b2f66c45f",
-  "sha256Calculator": "d9e307e7d3b3ad3ab53c795ae0d45164fc839abd0a52223592d97cef166d759c",
-  "releaseNotes": "Notes v1.8.206 (Build 378):\n• Everything loads Cherish, WhatsApp, and Telegram chat text reliably\n• Shared Gallery waits until chat history is verified\n• Bug fixes and refinements",
-  "releaseDate": "2026-12-01T08:58:45Z"
+  "versionCode": 379,
+  "versionName": "1.8.207",
+  "tagName": "v1.8.207-379",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.207-379/app_update_379_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.207-379/app_update_379_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.207-379/app_update_379_calculator.apk",
+  "assetSize": 23915586,
+  "assetSizeNotes": 23915586,
+  "assetSizeCalculator": 23915462,
+  "sha256Notes": "266d95a07d0c8abbeb3211c35fafae386094c8907561437842e94a5cab8cbc72",
+  "sha256Calculator": "08b0949b8e75da18bec49ed47d612a2a7322a2d641f841713585ae9567ab83bb",
+  "releaseNotes": "Notes v1.8.207 (Build 379):\n• Everything no longer gets stuck at 5% while preparing\n• Bug fixes and refinements",
+  "releaseDate": "2026-12-01T10:38:52Z"
 }
