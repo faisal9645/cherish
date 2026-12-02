@@ -1,15 +1,15 @@
 {
-  "versionCode": 388,
-  "versionName": "1.8.216",
-  "tagName": "v1.8.216-388",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.216-388/app_update_388_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.216-388/app_update_388_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.216-388/app_update_388_calculator.apk",
-  "assetSize": 23959250,
-  "assetSizeNotes": 23959250,
-  "assetSizeCalculator": 23959250,
-  "sha256Notes": "a80c8bbd653e8be3588f29814248c3a86cb67911ec24f21c291a550844c4c9fa",
-  "sha256Calculator": "db84bbbe4b7ba6b6a25304d123fa02a533412733926e8a6f50f2f061c8847584",
-  "releaseNotes": "Notes v1.8.216 (Build 388):\n• Everything rechecks saved and cloud chat history and resumes interrupted recovery. Shared Gallery opens with saved items and counts. Improved Love & Us loading and multi-photo chat layouts.",
-  "releaseDate": "2026-12-02T13:13:01Z"
+  "versionCode": 389,
+  "versionName": "1.8.217",
+  "tagName": "v1.8.217-389",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.217-389/app_update_389_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.217-389/app_update_389_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.217-389/app_update_389_calculator.apk",
+  "assetSize": 23966090,
+  "assetSizeNotes": 23966090,
+  "assetSizeCalculator": 23966090,
+  "sha256Notes": "0bbb58532ee1000d991c5eb71ce49de5c7e1b1a7e3f84725365e0ec69e13827a",
+  "sha256Calculator": "59a00246b16b86286a933f97936738dad8220306c2b930f28718eab68e16d4e3",
+  "releaseNotes": "Notes v1.8.217 (Build 389):\n• Selecting Everything in Settings now reliably recovers older text messages on the chat screen and restores all Shared Gallery categories including media, links, voice notes, documents, starred messages, and calls.",
+  "releaseDate": "2026-12-02T16:08:24Z"
 }
