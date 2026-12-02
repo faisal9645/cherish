@@ -1,15 +1,15 @@
 {
-  "versionCode": 385,
-  "versionName": "1.8.213",
-  "tagName": "v1.8.213-385",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.213-385/app_update_385_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.213-385/app_update_385_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.213-385/app_update_385_calculator.apk",
-  "assetSize": 23944998,
-  "assetSizeNotes": 23944998,
-  "assetSizeCalculator": 23944998,
-  "sha256Notes": "e66ac42dc5bc14a328511472c935d852a0a1e6d8131add916eb267c1de79a4fa",
-  "sha256Calculator": "7f89c0d27bc5673fb700dc637663a4c63494197428b962d26396307ed8c0036f",
-  "releaseNotes": "Notes v1.8.213 (Build 385):\n• Stacked chat notifications and consistent theme accents\n• First chat calendar shortcut, Photo Tree pages, and smoother scrolling\n• More reliable history restore and Shared Gallery performance\n• Bug fixes and refinements",
-  "releaseDate": "2026-12-02T08:44:21Z"
+  "versionCode": 386,
+  "versionName": "1.8.214",
+  "tagName": "v1.8.214-386",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.214-386/app_update_386_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.214-386/app_update_386_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.214-386/app_update_386_calculator.apk",
+  "assetSize": 23950430,
+  "assetSizeNotes": 23950430,
+  "assetSizeCalculator": 23950434,
+  "sha256Notes": "b7cfb7fcd067856120908da6a01a2bf45f1a78b0d7a8f893f5f07581e3885df9",
+  "sha256Calculator": "b4e01ba787ce8f3878828531f7a5dcb13c41db011193aa74642d67f9bcc37556",
+  "releaseNotes": "Notes v1.8.214 (Build 386):\n• Improved older chat loading and calendar navigation.\n• Saved gallery items reopen together, with clearer voice and video controls.\n• Dated photo tree entries can open their chat day.",
+  "releaseDate": "2026-12-02T10:26:03Z"
 }
