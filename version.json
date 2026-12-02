@@ -1,15 +1,15 @@
 {
-  "versionCode": 389,
-  "versionName": "1.8.217",
-  "tagName": "v1.8.217-389",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.217-389/app_update_389_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.217-389/app_update_389_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.217-389/app_update_389_calculator.apk",
-  "assetSize": 23966090,
-  "assetSizeNotes": 23966090,
-  "assetSizeCalculator": 23966090,
-  "sha256Notes": "0bbb58532ee1000d991c5eb71ce49de5c7e1b1a7e3f84725365e0ec69e13827a",
-  "sha256Calculator": "59a00246b16b86286a933f97936738dad8220306c2b930f28718eab68e16d4e3",
-  "releaseNotes": "Notes v1.8.217 (Build 389):\n• Selecting Everything in Settings now reliably recovers older text messages on the chat screen and restores all Shared Gallery categories including media, links, voice notes, documents, starred messages, and calls.",
-  "releaseDate": "2026-12-02T16:08:24Z"
+  "versionCode": 390,
+  "versionName": "1.8.218",
+  "tagName": "v1.8.218-390",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.218-390/app_update_390_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.218-390/app_update_390_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.218-390/app_update_390_calculator.apk",
+  "assetSize": 23972298,
+  "assetSizeNotes": 23972298,
+  "assetSizeCalculator": 23972294,
+  "sha256Notes": "52b824f4f5158f393df4d40bdc464f7d93414eede00e784356a18fd289b2e95d",
+  "sha256Calculator": "a79cbe466194e4a0c35a76cf2a42c7116b60925738c1a028c0d1991998d3904f",
+  "releaseNotes": "Notes v1.8.218 (Build 390):\n• Prevents out-of-memory errors, database lock stalls, and quota timeouts when Everything recovers large chat archives, falls back to local cache and direct text lookups so recovered text messages reliably appear on the chat screen, and avoids redundant Shared Gallery syncs.",
+  "releaseDate": "2026-12-02T17:31:57Z"
 }
