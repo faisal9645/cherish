@@ -1,15 +1,15 @@
 {
-  "versionCode": 386,
-  "versionName": "1.8.214",
-  "tagName": "v1.8.214-386",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.214-386/app_update_386_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.214-386/app_update_386_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.214-386/app_update_386_calculator.apk",
-  "assetSize": 23950430,
-  "assetSizeNotes": 23950430,
-  "assetSizeCalculator": 23950434,
-  "sha256Notes": "b7cfb7fcd067856120908da6a01a2bf45f1a78b0d7a8f893f5f07581e3885df9",
-  "sha256Calculator": "b4e01ba787ce8f3878828531f7a5dcb13c41db011193aa74642d67f9bcc37556",
-  "releaseNotes": "Notes v1.8.214 (Build 386):\n• Improved older chat loading and calendar navigation.\n• Saved gallery items reopen together, with clearer voice and video controls.\n• Dated photo tree entries can open their chat day.",
-  "releaseDate": "2026-12-02T10:26:03Z"
+  "versionCode": 387,
+  "versionName": "1.8.215",
+  "tagName": "v1.8.215-387",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.215-387/app_update_387_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.215-387/app_update_387_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.215-387/app_update_387_calculator.apk",
+  "assetSize": 23955686,
+  "assetSizeNotes": 23955686,
+  "assetSizeCalculator": 23955686,
+  "sha256Notes": "9bf989b26666e8f59a68daa43b43c7528cc4b39e69046b6d3165a49e68a58e03",
+  "sha256Calculator": "c251205eb5b81d85871548bbe8fae8cd2c70e88f3d490b126fff6c3d5867d607",
+  "releaseNotes": "Notes v1.8.215 (Build 387):\n• Calendar jumps and Show in chat open saved messages more reliably. Fix duplicate WhatsApp photos and overlapping emoji animations.",
+  "releaseDate": "2026-12-02T11:42:02Z"
 }
