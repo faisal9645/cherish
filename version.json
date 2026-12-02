@@ -1,15 +1,15 @@
 {
-  "versionCode": 384,
-  "versionName": "1.8.212",
-  "tagName": "v1.8.212-384",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.212-384/app_update_384_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.212-384/app_update_384_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.212-384/app_update_384_calculator.apk",
-  "assetSize": 23931702,
-  "assetSizeNotes": 23931702,
-  "assetSizeCalculator": 23931754,
-  "sha256Notes": "b79d899f4e3ffe1c63d9d37b122a7858be1bdb1b12a40638a57c91ed980b3a28",
-  "sha256Calculator": "a467e9b4777403ede8bc880306db09af506cd0d5d25560ff617fa465f5726acd",
-  "releaseNotes": "Notes v1.8.212 (Build 384):\n• Faster startup and smoother scrolling across screens\n• More reliable Everything history restore, calendar jumps, and media playback\n• Bug fixes and refinements",
-  "releaseDate": "2026-12-02T07:06:00Z"
+  "versionCode": 385,
+  "versionName": "1.8.213",
+  "tagName": "v1.8.213-385",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.213-385/app_update_385_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.213-385/app_update_385_notes.apk",
+  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.213-385/app_update_385_calculator.apk",
+  "assetSize": 23944998,
+  "assetSizeNotes": 23944998,
+  "assetSizeCalculator": 23944998,
+  "sha256Notes": "e66ac42dc5bc14a328511472c935d852a0a1e6d8131add916eb267c1de79a4fa",
+  "sha256Calculator": "7f89c0d27bc5673fb700dc637663a4c63494197428b962d26396307ed8c0036f",
+  "releaseNotes": "Notes v1.8.213 (Build 385):\n• Stacked chat notifications and consistent theme accents\n• First chat calendar shortcut, Photo Tree pages, and smoother scrolling\n• More reliable history restore and Shared Gallery performance\n• Bug fixes and refinements",
+  "releaseDate": "2026-12-02T08:44:21Z"
 }
