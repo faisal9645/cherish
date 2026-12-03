@@ -1,12 +1,12 @@
 {
-  "versionCode": 391,
-  "versionName": "1.8.219",
-  "tagName": "v1.8.219-391",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.219-391/app_update_391_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.219-391/app_update_391_notes.apk",
-  "assetSize": 23955374,
-  "assetSizeNotes": 23955374,
-  "sha256Notes": "38eb7267b73b73994cf0131a56f4f3f9924d589d0e9f2ed2501eb106bd639e37",
-  "releaseNotes": "Notes v1.8.219 (Build 391):\n• Choosing Everything brings older chat back complete: text, voice notes, calls, photos and links appear together in order, instead of only media and links.\n• Older messages load page by page as you scroll up, with nothing skipped in between.",
-  "releaseDate": "2026-12-03T11:58:36Z"
+  "versionCode": 392,
+  "versionName": "1.8.220",
+  "tagName": "v1.8.220-392",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.220-392/app_update_392_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.220-392/app_update_392_notes.apk",
+  "assetSize": 23957430,
+  "assetSizeNotes": 23957430,
+  "sha256Notes": "9346ab22b17b7eda763d327b146a6e4a7c9d2eb967b3d1b1767697304e097681",
+  "releaseNotes": "Notes v1.8.220 (Build 392):\n• Jumping to a date from the calendar now shows every message of that day, including text, voice notes, calls, photos and links, instead of only media and links.\n• Older chat loads much faster and scrolls smoothly, with the next messages prepared ahead so loading pauses are rare.\n• Choosing Everything continues bringing back history from where it left off instead of starting over.",
+  "releaseDate": "2026-12-03T13:44:26Z"
 }
