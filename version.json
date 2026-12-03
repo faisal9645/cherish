@@ -1,12 +1,12 @@
 {
-  "versionCode": 392,
-  "versionName": "1.8.220",
-  "tagName": "v1.8.220-392",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.220-392/app_update_392_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.220-392/app_update_392_notes.apk",
-  "assetSize": 23957430,
-  "assetSizeNotes": 23957430,
-  "sha256Notes": "9346ab22b17b7eda763d327b146a6e4a7c9d2eb967b3d1b1767697304e097681",
-  "releaseNotes": "Notes v1.8.220 (Build 392):\n• Jumping to a date from the calendar now shows every message of that day, including text, voice notes, calls, photos and links, instead of only media and links.\n• Older chat loads much faster and scrolls smoothly, with the next messages prepared ahead so loading pauses are rare.\n• Choosing Everything continues bringing back history from where it left off instead of starting over.",
-  "releaseDate": "2026-12-03T13:44:26Z"
+  "versionCode": 393,
+  "versionName": "1.8.221",
+  "tagName": "v1.8.221-393",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.221-393/app_update_393_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.221-393/app_update_393_notes.apk",
+  "assetSize": 23992210,
+  "assetSizeNotes": 23992210,
+  "sha256Notes": "ebd2d1bc63d8fb0357f5208bbe1280f99093b964169dcafefacca80ec723ccf0",
+  "releaseNotes": "Notes v1.8.221 (Build 393):\n• Export and restore local notes, including checklists and reminders, while keeping edits made on this device.\n• Undo note deletions and keep your draft when opening a reminder.",
+  "releaseDate": "2026-12-03T17:56:21Z"
 }
