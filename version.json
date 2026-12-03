@@ -1,12 +1,12 @@
 {
-  "versionCode": 393,
-  "versionName": "1.8.221",
-  "tagName": "v1.8.221-393",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.221-393/app_update_393_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.221-393/app_update_393_notes.apk",
-  "assetSize": 23992210,
-  "assetSizeNotes": 23992210,
-  "sha256Notes": "ebd2d1bc63d8fb0357f5208bbe1280f99093b964169dcafefacca80ec723ccf0",
-  "releaseNotes": "Notes v1.8.221 (Build 393):\n• Export and restore local notes, including checklists and reminders, while keeping edits made on this device.\n• Undo note deletions and keep your draft when opening a reminder.",
-  "releaseDate": "2026-12-03T17:56:21Z"
+  "versionCode": 394,
+  "versionName": "1.8.222",
+  "tagName": "v1.8.222-394",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.222-394/app_update_394_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.222-394/app_update_394_notes.apk",
+  "assetSize": 23996526,
+  "assetSizeNotes": 23996526,
+  "sha256Notes": "41d8a3a908ee9b919a0cfbb897c2730921b4671df99c31aab2e2b0555f019d70",
+  "releaseNotes": "Notes v1.8.222 (Build 394):\n• Fixed newer messages sometimes not loading after jumping to a date or a message.\n• Shared Gallery's first full check carries on where it stopped instead of starting over.\n• Imported WhatsApp round videos show as circle videos.\n• The Telegram mark on imported messages keeps its blue in dark mode.",
+  "releaseDate": "2026-12-03T19:25:17Z"
 }
