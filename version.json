@@ -1,15 +1,12 @@
 {
-  "versionCode": 390,
-  "versionName": "1.8.218",
-  "tagName": "v1.8.218-390",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.218-390/app_update_390_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.218-390/app_update_390_notes.apk",
-  "downloadUrlCalculator": "https://github.com/faisal9645/cherish/releases/download/v1.8.218-390/app_update_390_calculator.apk",
-  "assetSize": 23972298,
-  "assetSizeNotes": 23972298,
-  "assetSizeCalculator": 23972294,
-  "sha256Notes": "52b824f4f5158f393df4d40bdc464f7d93414eede00e784356a18fd289b2e95d",
-  "sha256Calculator": "a79cbe466194e4a0c35a76cf2a42c7116b60925738c1a028c0d1991998d3904f",
-  "releaseNotes": "Notes v1.8.218 (Build 390):\n• Prevents out-of-memory errors, database lock stalls, and quota timeouts when Everything recovers large chat archives, falls back to local cache and direct text lookups so recovered text messages reliably appear on the chat screen, and avoids redundant Shared Gallery syncs.",
-  "releaseDate": "2026-12-02T17:31:57Z"
+  "versionCode": 391,
+  "versionName": "1.8.219",
+  "tagName": "v1.8.219-391",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.219-391/app_update_391_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.219-391/app_update_391_notes.apk",
+  "assetSize": 23955374,
+  "assetSizeNotes": 23955374,
+  "sha256Notes": "38eb7267b73b73994cf0131a56f4f3f9924d589d0e9f2ed2501eb106bd639e37",
+  "releaseNotes": "Notes v1.8.219 (Build 391):\n• Choosing Everything brings older chat back complete: text, voice notes, calls, photos and links appear together in order, instead of only media and links.\n• Older messages load page by page as you scroll up, with nothing skipped in between.",
+  "releaseDate": "2026-12-03T11:58:36Z"
 }
