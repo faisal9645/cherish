@@ -1,12 +1,12 @@
 {
-  "versionCode": 398,
-  "versionName": "1.8.226",
-  "tagName": "v1.8.226-398",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.226-398/app_update_398_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.226-398/app_update_398_notes.apk",
+  "versionCode": 399,
+  "versionName": "1.8.227",
+  "tagName": "v1.8.227-399",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.227-399/app_update_399_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.227-399/app_update_399_notes.apk",
   "assetSize": 24158515,
   "assetSizeNotes": 24158515,
-  "sha256Notes": "2702605c6e07c35bd748fe71a8414e6b34fde5278689c55c38d1fcea15524ed4",
-  "releaseNotes": "Notes v1.8.226 (Build 398):\n• Imported WhatsApp videos and circle videos show up in chat and Shared Gallery within a minute.\n• Older messages keep loading smoothly after an import, including after a calendar jump.\n• Love & Us opens with your memories, Photo Tree and On this day already there.",
-  "releaseDate": "2026-12-04T17:20:00Z"
+  "sha256Notes": "4937e9c093e36fd75a60f50fc84a53e46f52fd05cb2d393c04953af852015432",
+  "releaseNotes": "Notes v1.8.227 (Build 399):\n• Fixed the app sometimes freezing and closing while scrolling through older chat on a long history.\n• Fixed a rare crash right after opening the app.",
+  "releaseDate": "2026-12-04T20:07:44Z"
 }
