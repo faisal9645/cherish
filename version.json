@@ -1,12 +1,12 @@
 {
-  "versionCode": 395,
-  "versionName": "1.8.223",
-  "tagName": "v1.8.223-395",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.223-395/app_update_395_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.223-395/app_update_395_notes.apk",
-  "assetSize": 24004046,
-  "assetSizeNotes": 24004046,
-  "sha256Notes": "2810644feb28a9958316d04c0e8df7122a032ec0f319b281b74132f237791ac2",
-  "releaseNotes": "Notes v1.8.223 (Build 395):\n• Chat history loads more reliably in both directions after opening a calendar date.\n• Our Memories and Photo Tree now show saved counts in Love & Us.\n• Back closes Cherish from Chat, Settings, and Love & Us when Disguise Mode is off.",
-  "releaseDate": "2026-12-04T10:47:04Z"
+  "versionCode": 396,
+  "versionName": "1.8.224",
+  "tagName": "v1.8.224-396",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.224-396/app_update_396_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.224-396/app_update_396_notes.apk",
+  "assetSize": 24015378,
+  "assetSizeNotes": 24015378,
+  "sha256Notes": "906361adaf975eeb1e299ea519c56cadf53b42be42d90c4d4bfd573b3b4d5aac",
+  "releaseNotes": "Notes v1.8.224 (Build 396):\n• Fixed full-screen video and video note playback when opened from Chat.\n• Fixed offline and overnight message delivery so queued messages remain visible after sending.\n• Fixed Shared Gallery pinch-to-zoom sizing and kept voice notes and video thumbnails during cache cleanups.\n• Fixed Hide Notification Content quick actions, disguise unlock indicators, and call masking.\n• Improved Notes checklist updates, scheduled messages, message reminders, call routing, and sign-out cleanup.",
+  "releaseDate": "2026-12-04T12:17:56Z"
 }
