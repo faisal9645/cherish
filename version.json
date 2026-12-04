@@ -1,12 +1,12 @@
 {
-  "versionCode": 397,
-  "versionName": "1.8.225",
-  "tagName": "v1.8.225-397",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.225-397/app_update_397_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.225-397/app_update_397_notes.apk",
-  "assetSize": 24154419,
-  "assetSizeNotes": 24154419,
-  "sha256Notes": "ac7f6d4d1260f63909cfdd34900e36f7c8f8521d6a06e65dd1d089cc5729d423",
-  "releaseNotes": "Notes v1.8.225 (Build 397):\n• Calendar jumps open with the messages before and after the day already there, and a quiet day shows one small \"Loading messages…\" instead of two loaders.\n• \"Today\" brings you back to the newest message reliably after browsing an old date.\n• Shared Gallery opens straight to your photos after the app was closed, without looking like it reloads.\n• On this day on Love & Us comes back after the phone was briefly offline.\n• Photo Tree: profile photos from before the tree began can now be added to whose they were.\n• The wait after wrong app-lock PINs can no longer be skipped by changing the phone's clock.\n• Security and reliability improvements for backups, calls, reminders, notes and Watch Party.",
-  "releaseDate": "2026-12-04T15:35:10Z"
+  "versionCode": 398,
+  "versionName": "1.8.226",
+  "tagName": "v1.8.226-398",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.226-398/app_update_398_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.226-398/app_update_398_notes.apk",
+  "assetSize": 24158515,
+  "assetSizeNotes": 24158515,
+  "sha256Notes": "2702605c6e07c35bd748fe71a8414e6b34fde5278689c55c38d1fcea15524ed4",
+  "releaseNotes": "Notes v1.8.226 (Build 398):\n• Imported WhatsApp videos and circle videos show up in chat and Shared Gallery within a minute.\n• Older messages keep loading smoothly after an import, including after a calendar jump.\n• Love & Us opens with your memories, Photo Tree and On this day already there.",
+  "releaseDate": "2026-12-04T17:20:00Z"
 }
