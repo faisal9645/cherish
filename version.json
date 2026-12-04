@@ -1,12 +1,12 @@
 {
-  "versionCode": 396,
-  "versionName": "1.8.224",
-  "tagName": "v1.8.224-396",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.224-396/app_update_396_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.224-396/app_update_396_notes.apk",
-  "assetSize": 24015378,
-  "assetSizeNotes": 24015378,
-  "sha256Notes": "906361adaf975eeb1e299ea519c56cadf53b42be42d90c4d4bfd573b3b4d5aac",
-  "releaseNotes": "Notes v1.8.224 (Build 396):\n• Fixed full-screen video and video note playback when opened from Chat.\n• Fixed offline and overnight message delivery so queued messages remain visible after sending.\n• Fixed Shared Gallery pinch-to-zoom sizing and kept voice notes and video thumbnails during cache cleanups.\n• Fixed Hide Notification Content quick actions, disguise unlock indicators, and call masking.\n• Improved Notes checklist updates, scheduled messages, message reminders, call routing, and sign-out cleanup.",
-  "releaseDate": "2026-12-04T12:17:56Z"
+  "versionCode": 397,
+  "versionName": "1.8.225",
+  "tagName": "v1.8.225-397",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.225-397/app_update_397_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.225-397/app_update_397_notes.apk",
+  "assetSize": 24154419,
+  "assetSizeNotes": 24154419,
+  "sha256Notes": "ac7f6d4d1260f63909cfdd34900e36f7c8f8521d6a06e65dd1d089cc5729d423",
+  "releaseNotes": "Notes v1.8.225 (Build 397):\n• Calendar jumps open with the messages before and after the day already there, and a quiet day shows one small \"Loading messages…\" instead of two loaders.\n• \"Today\" brings you back to the newest message reliably after browsing an old date.\n• Shared Gallery opens straight to your photos after the app was closed, without looking like it reloads.\n• On this day on Love & Us comes back after the phone was briefly offline.\n• Photo Tree: profile photos from before the tree began can now be added to whose they were.\n• The wait after wrong app-lock PINs can no longer be skipped by changing the phone's clock.\n• Security and reliability improvements for backups, calls, reminders, notes and Watch Party.",
+  "releaseDate": "2026-12-04T15:35:10Z"
 }
