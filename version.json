@@ -1,12 +1,12 @@
 {
-  "versionCode": 399,
-  "versionName": "1.8.227",
-  "tagName": "v1.8.227-399",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.227-399/app_update_399_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.227-399/app_update_399_notes.apk",
+  "versionCode": 400,
+  "versionName": "1.8.228",
+  "tagName": "v1.8.228-400",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.228-400/app_update_400_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.228-400/app_update_400_notes.apk",
   "assetSize": 24158515,
   "assetSizeNotes": 24158515,
-  "sha256Notes": "4937e9c093e36fd75a60f50fc84a53e46f52fd05cb2d393c04953af852015432",
-  "releaseNotes": "Notes v1.8.227 (Build 399):\n• Fixed the app sometimes freezing and closing while scrolling through older chat on a long history.\n• Fixed a rare crash right after opening the app.",
-  "releaseDate": "2026-12-04T20:07:44Z"
+  "sha256Notes": "aa6a4fc23cf70b8af2f277e982165f7750ebfd28a1d277260dc83ad1ca0fabdb",
+  "releaseNotes": "Notes v1.8.228 (Build 400):\n• After a calendar jump, scrolling to older or newer messages keeps loading straight away.",
+  "releaseDate": "2026-12-05T03:55:58Z"
 }
