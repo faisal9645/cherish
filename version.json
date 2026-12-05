@@ -1,12 +1,12 @@
 {
-  "versionCode": 400,
-  "versionName": "1.8.228",
-  "tagName": "v1.8.228-400",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.228-400/app_update_400_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.228-400/app_update_400_notes.apk",
-  "assetSize": 24158515,
-  "assetSizeNotes": 24158515,
-  "sha256Notes": "aa6a4fc23cf70b8af2f277e982165f7750ebfd28a1d277260dc83ad1ca0fabdb",
-  "releaseNotes": "Notes v1.8.228 (Build 400):\n• After a calendar jump, scrolling to older or newer messages keeps loading straight away.",
-  "releaseDate": "2026-12-05T03:55:58Z"
+  "versionCode": 401,
+  "versionName": "1.8.229",
+  "tagName": "v1.8.229-401",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.229-401/app_update_401_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.229-401/app_update_401_notes.apk",
+  "assetSize": 24170803,
+  "assetSizeNotes": 24170803,
+  "sha256Notes": "fc79dc0b363528d57c2645a631c18d379345f8c5baa71e510d3e67eeb2043b76",
+  "releaseNotes": "Notes v1.8.229 (Build 401):\n• Scrolling through older and newer chat is faster and no longer gets stuck after going back to today.\n• Shared Gallery shows every Telegram and WhatsApp call, and video notes from every app as matching round thumbnails.\n• Messages deleted for both stay deleted after reinstalling.\n• The Photo Tree opens instantly once loaded.",
+  "releaseDate": "2026-12-05T06:06:28Z"
 }
