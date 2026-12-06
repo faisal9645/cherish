@@ -1,12 +1,12 @@
 {
-  "versionCode": 403,
-  "versionName": "1.8.231",
-  "tagName": "v1.8.231-403",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.231-403/app_update_403_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.231-403/app_update_403_notes.apk",
-  "assetSize": 24195379,
-  "assetSizeNotes": 24195379,
-  "sha256Notes": "962d023a91ca8f56014614c8ed68954447e6245d578662aae70beb78ae3fd07b",
-  "releaseNotes": "Notes v1.8.231 (Build 403):\n• Shared Gallery opens faster, and switching back to chat takes less time.",
-  "releaseDate": "2026-12-06T08:19:37Z"
+  "versionCode": 404,
+  "versionName": "1.8.232",
+  "tagName": "v1.8.232-404",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.232-404/app_update_404_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.232-404/app_update_404_notes.apk",
+  "assetSize": 24207667,
+  "assetSizeNotes": 24207667,
+  "sha256Notes": "2d9691b134948cd9f984b4f8b96f86d1063cdec9a33d70af9edfffa20c994b4d",
+  "releaseNotes": "Notes v1.8.232 (Build 404):\n• Refined the hug animation with continuous arms and hands, added customizable hug button settings in Chats, fixed newer-message loading when scrolling calendar history, and kept reply card swipes from switching tabs.",
+  "releaseDate": "2026-12-06T16:02:56Z"
 }
