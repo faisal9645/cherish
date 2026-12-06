@@ -1,12 +1,12 @@
 {
-  "versionCode": 402,
-  "versionName": "1.8.230",
-  "tagName": "v1.8.230-402",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.230-402/app_update_402_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.230-402/app_update_402_notes.apk",
-  "assetSize": 24183091,
-  "assetSizeNotes": 24183091,
-  "sha256Notes": "e87a9631c24505b4855f6c5f9d55f22f6ea62f34830f41e87dac26a4ec6e93d4",
-  "releaseNotes": "Notes v1.8.230 (Build 402):\n• Older and newer messages load straight away after jumping to a date, many at a time.\n• Fixed the chat slowing down and loading getting stuck after a lot of history was loaded.\n• Shared Gallery thumbnails appear faster while scrolling, on mobile data too.",
-  "releaseDate": "2026-12-05T17:09:25Z"
+  "versionCode": 403,
+  "versionName": "1.8.231",
+  "tagName": "v1.8.231-403",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.231-403/app_update_403_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.231-403/app_update_403_notes.apk",
+  "assetSize": 24195379,
+  "assetSizeNotes": 24195379,
+  "sha256Notes": "962d023a91ca8f56014614c8ed68954447e6245d578662aae70beb78ae3fd07b",
+  "releaseNotes": "Notes v1.8.231 (Build 403):\n• Shared Gallery opens faster, and switching back to chat takes less time.",
+  "releaseDate": "2026-12-06T08:19:37Z"
 }
