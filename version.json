@@ -1,12 +1,12 @@
 {
-  "versionCode": 406,
-  "versionName": "1.8.234",
-  "tagName": "v1.8.234-406",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.234-406/app_update_406_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.234-406/app_update_406_notes.apk",
-  "assetSize": 24228147,
-  "assetSizeNotes": 24228147,
-  "sha256Notes": "115b3c5e3c85d6cd88333339395e825bec5fed1f89baf52f7252a2b79439d659",
-  "releaseNotes": "Notes v1.8.234 (Build 406):\n• Improved scrolling smoothness across Chats, Memories, Notes, Important Dates, and Lifetime Journey, and eliminated anchor jumps when loading older messages.\n• Sped up Shared Gallery thumbnail loading during scrollbar drags, fixed gallery viewport preloading and video note preview decoding, and made pinch/drag gestures in the full-screen media viewer more responsive.\n• Moved heavy background work, message decryption, audio progress polling, and security checks off the UI thread so tab switches, calls, and animations stay fluid.",
-  "releaseDate": "2026-12-07T12:43:29Z"
+  "versionCode": 407,
+  "versionName": "1.8.235",
+  "tagName": "v1.8.235-407",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.235-407/app_update_407_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.235-407/app_update_407_notes.apk",
+  "assetSize": 24851857,
+  "assetSizeNotes": 24851857,
+  "sha256Notes": "8c9538ebf2f4479bf2c4aabb527e3e7df7b6640d2916d187867d202aec8ebd9d",
+  "releaseNotes": "Notes v1.8.235 (Build 407):\n• Added the Romantic Couple sticker pack to chat.\n• Added an optional screenshot notification setting for chat.",
+  "releaseDate": "2026-12-07T16:41:16Z"
 }
