@@ -1,12 +1,12 @@
 {
-  "versionCode": 405,
-  "versionName": "1.8.233",
-  "tagName": "v1.8.233-405",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.233-405/app_update_405_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.233-405/app_update_405_notes.apk",
-  "assetSize": 24215859,
-  "assetSizeNotes": 24215859,
-  "sha256Notes": "9a933a1b930e0b0902c8bd1879caf6e5e820d9a88ce64cc965f9cead65202bf3",
-  "releaseNotes": "Notes v1.8.233 (Build 405):\n• Shared Gallery pictures now load while you drag the scrollbar, so you land on photos instead of grey tiles. Photo rotation and metadata removal use a safer, more up-to-date library.",
-  "releaseDate": "2026-12-07T07:06:52Z"
+  "versionCode": 406,
+  "versionName": "1.8.234",
+  "tagName": "v1.8.234-406",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.234-406/app_update_406_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.234-406/app_update_406_notes.apk",
+  "assetSize": 24228147,
+  "assetSizeNotes": 24228147,
+  "sha256Notes": "115b3c5e3c85d6cd88333339395e825bec5fed1f89baf52f7252a2b79439d659",
+  "releaseNotes": "Notes v1.8.234 (Build 406):\n• Improved scrolling smoothness across Chats, Memories, Notes, Important Dates, and Lifetime Journey, and eliminated anchor jumps when loading older messages.\n• Sped up Shared Gallery thumbnail loading during scrollbar drags, fixed gallery viewport preloading and video note preview decoding, and made pinch/drag gestures in the full-screen media viewer more responsive.\n• Moved heavy background work, message decryption, audio progress polling, and security checks off the UI thread so tab switches, calls, and animations stay fluid.",
+  "releaseDate": "2026-12-07T12:43:29Z"
 }
