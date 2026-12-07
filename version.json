@@ -1,12 +1,12 @@
 {
-  "versionCode": 404,
-  "versionName": "1.8.232",
-  "tagName": "v1.8.232-404",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.232-404/app_update_404_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.232-404/app_update_404_notes.apk",
-  "assetSize": 24207667,
-  "assetSizeNotes": 24207667,
-  "sha256Notes": "2d9691b134948cd9f984b4f8b96f86d1063cdec9a33d70af9edfffa20c994b4d",
-  "releaseNotes": "Notes v1.8.232 (Build 404):\n• Refined the hug animation with continuous arms and hands, added customizable hug button settings in Chats, fixed newer-message loading when scrolling calendar history, and kept reply card swipes from switching tabs.",
-  "releaseDate": "2026-12-06T16:02:56Z"
+  "versionCode": 405,
+  "versionName": "1.8.233",
+  "tagName": "v1.8.233-405",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.233-405/app_update_405_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.233-405/app_update_405_notes.apk",
+  "assetSize": 24215859,
+  "assetSizeNotes": 24215859,
+  "sha256Notes": "9a933a1b930e0b0902c8bd1879caf6e5e820d9a88ce64cc965f9cead65202bf3",
+  "releaseNotes": "Notes v1.8.233 (Build 405):\n• Shared Gallery pictures now load while you drag the scrollbar, so you land on photos instead of grey tiles. Photo rotation and metadata removal use a safer, more up-to-date library.",
+  "releaseDate": "2026-12-07T07:06:52Z"
 }
