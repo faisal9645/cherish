@@ -1,12 +1,12 @@
 {
-  "versionCode": 408,
-  "versionName": "1.8.236",
-  "tagName": "v1.8.236-408",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.236-408/app_update_408_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.236-408/app_update_408_notes.apk",
-  "assetSize": 24954369,
-  "assetSizeNotes": 24954369,
-  "sha256Notes": "2e36d4393bf2fafedb0f05484462c751d002f323848aa3f5abcea1c76a4b1e65",
-  "releaseNotes": "Notes v1.8.236 (Build 408):\n• Scrolling after a calendar jump now continues through older and newer chat messages, including WhatsApp and Telegram imports.\n• Save your Cherish login in your Android password manager and use biometrics to sign in after reinstalling.",
-  "releaseDate": "2026-12-08T16:21:19Z"
+  "versionCode": 409,
+  "versionName": "1.8.237",
+  "tagName": "v1.8.237-409",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.237-409/app_update_409_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.237-409/app_update_409_notes.apk",
+  "assetSize": 24970753,
+  "assetSizeNotes": 24970753,
+  "sha256Notes": "b95190c51f9f8e0bc1999974e72701a294bf54dc4a642c45092cff300648d36d",
+  "releaseNotes": "Notes v1.8.237 (Build 409):\n• Voice chats and call recordings now appear in a smooth floating bar over the chat that stays accessible while you scroll or switch tabs.\n• Upgraded circular video notes with an interactive 360° scrub ring, -5s/+5s skip controls, 1x/1.5x/2x playback speeds, hold-to-2x boost, and a live timer.\n• Added a quick \"Sometime today\" button when recording a Love Synchronicity moment.",
+  "releaseDate": "2026-12-08T17:26:01Z"
 }
