@@ -1,12 +1,12 @@
 {
-  "versionCode": 410,
-  "versionName": "1.8.238",
-  "tagName": "v1.8.238-410",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.238-410/app_update_410_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.238-410/app_update_410_notes.apk",
+  "versionCode": 411,
+  "versionName": "1.8.239",
+  "tagName": "v1.8.239-411",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.239-411/app_update_411_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.239-411/app_update_411_notes.apk",
   "assetSize": 24974849,
   "assetSizeNotes": 24974849,
-  "sha256Notes": "04e397dfbed4ddeb0c6cd8dd19cc2b0acf7597fe9442a7c90f7758a36962e9f0",
-  "releaseNotes": "Notes v1.8.238 (Build 410):\n• Scroll to earlier and newer messages after jumping to a date, including on a slow connection.\n• Keep your place when returning from search or a photo and reach both ends of imported chats with the scrollbar.",
-  "releaseDate": "2026-12-09T07:53:30Z"
+  "sha256Notes": "d5ff2ca1d589582de607946340d9455d1036f851173c111039f3a3c6398c32d2",
+  "releaseNotes": "Notes v1.8.239 (Build 411):\n• Read saved messages sooner when jumping to a date and scrolling in either direction.\n• Scroll smoothly back to today and keep the selected date steady when dragging the scrollbar.",
+  "releaseDate": "2026-12-09T09:47:43Z"
 }
