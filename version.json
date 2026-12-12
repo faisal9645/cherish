@@ -1,12 +1,12 @@
 {
-  "versionCode": 411,
-  "versionName": "1.8.239",
-  "tagName": "v1.8.239-411",
-  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.239-411/app_update_411_notes.apk",
-  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.239-411/app_update_411_notes.apk",
+  "versionCode": 412,
+  "versionName": "1.8.240",
+  "tagName": "v1.8.240-412",
+  "downloadUrl": "https://github.com/faisal9645/cherish/releases/download/v1.8.240-412/app_update_412_notes.apk",
+  "downloadUrlNotes": "https://github.com/faisal9645/cherish/releases/download/v1.8.240-412/app_update_412_notes.apk",
   "assetSize": 24974849,
   "assetSizeNotes": 24974849,
-  "sha256Notes": "d5ff2ca1d589582de607946340d9455d1036f851173c111039f3a3c6398c32d2",
-  "releaseNotes": "Notes v1.8.239 (Build 411):\n• Read saved messages sooner when jumping to a date and scrolling in either direction.\n• Scroll smoothly back to today and keep the selected date steady when dragging the scrollbar.",
-  "releaseDate": "2026-12-09T09:47:43Z"
+  "sha256Notes": "61a20a647c36e36e1a5f8aa086f7be877387143ba8dacb0889df82d0fa979512",
+  "releaseNotes": "Notes v1.8.240 (Build 412):\n• Reconnect calls reliably after hold or network drops, keep multi-part call recordings in order with uninterrupted earpiece audio, and pause voice notes when playing video notes with sound.\n• Keep chat scrolling and photo viewer swiping smooth around circle videos, prevent media viewer freeze on cancelled back swipes, and fix photo detection in full-screen viewer.\n• Smooth out privacy cover transitions, preserve your current screen after App Lock unlock, prevent startup permission flicker, and improve update downloads and Google Drive backup reliability.",
+  "releaseDate": "2026-12-12T14:59:37Z"
 }
